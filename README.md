@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1732-find-the-highest-altitude) |
 | [1901-find-a-peak-element-ii](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1901-find-a-peak-element-ii) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Greedy
 |  |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/0686-repeated-string-match) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1768-merge-strings-alternately](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1768-merge-strings-alternately) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Dynamic Programming
 |  |
