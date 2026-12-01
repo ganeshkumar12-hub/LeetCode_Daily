@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1207-unique-number-of-occurrences) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1480-running-sum-of-1d-array) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/0268-missing-number) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1512-number-of-good-pairs) |
 ## Divide and Conquer
 |  |
