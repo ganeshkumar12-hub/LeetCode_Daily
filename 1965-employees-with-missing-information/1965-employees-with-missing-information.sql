@@ -1,15 +1,4 @@
-SELECT employee_id
-FROM Employees
-WHERE employee_id NOT IN (
-    SELECT employee_id FROM Salaries
-)
-
-UNION
-
-SELECT employee_id
-FROM Salaries
-WHERE employee_id NOT IN (
-    SELECT employee_id FROM Employees
-)
-
+SELECT employee_id from Employees e WHERE employee_id not in (Select employee_id from Salaries)
+UNION 
+SELECT employee_id from Salaries s WHERE employee_id not in (Select employee_id from Employees)
 ORDER BY employee_id;
