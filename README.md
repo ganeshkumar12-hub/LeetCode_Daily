@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1661-average-time-of-process-per-machine](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1683-invalid-tweets) |
 | [1693-daily-leads-and-partners](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1693-daily-leads-and-partners) |
+| [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1873-calculate-special-bonus) |
 | [1890-the-latest-login-in-2020](https://github.com/ganeshkumar12-hub/LeetCode_Daily/tree/master/1890-the-latest-login-in-2020) |
