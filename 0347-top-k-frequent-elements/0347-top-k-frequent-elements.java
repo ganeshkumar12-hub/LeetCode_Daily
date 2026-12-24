@@ -1,23 +1,28 @@
+import java.util.*;
+
 class Solution {
     public int[] topKFrequent(int[] nums, int k) {
 
-        HashMap<Integer,Integer> map = new HashMap<>();
+        HashMap<Integer, Integer> map = new HashMap<>();
 
-        for(int element : nums){
-            map.put(element, map.getOrDefault(element,0)+1);
+        for (int num : nums) {
+
+            map.put(num, map.getOrDefault(num, 0) + 1);
         }
 
-        ArrayList<Map.Entry<Integer,Integer>> arr =
-                new ArrayList<>(map.entrySet());
+        List<Integer> list = new ArrayList<>(map.keySet());
 
-        arr.sort((a,b)->b.getValue()-a.getValue());
+        list.sort((a, b) ->
+            Integer.compare(map.get(b), map.get(a))
+        );
 
-        int[] last = new int[k];
+        int[] ans = new int[k];
 
-        for(int i=0;i<k;i++){
-            last[i]=arr.get(i).getKey();
+        for (int i = 0; i < k; i++) {
+
+            ans[i] = list.get(i);
         }
 
-        return last;
+        return ans;
     }
 }
